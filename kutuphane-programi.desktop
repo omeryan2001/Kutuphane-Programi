@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Kütüphane Programı
+Comment=Kitap, öğrenci, ödünç ve iade işlemleri
+Icon=accessories-dictionary
+Exec=/usr/bin/kutuphane-programi
+Terminal=false
+Categories=Education;Office;
+Keywords=Kitap;Kütüphane;

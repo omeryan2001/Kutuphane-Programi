@@ -1,0 +1,10 @@
+[Unit]
+Description=KTP günlük yedekleme
+
+[Timer]
+OnCalendar=*-*-* 08:00:00
+Persistent=true
+OnStartupSec=2min
+
+[Install]
+WantedBy=timers.target

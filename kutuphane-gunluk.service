@@ -1,0 +1,8 @@
+[Unit]
+Description=KTP günlük SQLite yedeği
+
+[Service]
+Type=oneshot
+WorkingDirectory=/opt/kutuphane-programi
+UMask=0077
+ExecStart=/usr/bin/python3 -EsB -m kutuphane.services.backups
