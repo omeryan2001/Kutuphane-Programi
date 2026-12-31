@@ -1,0 +1,6 @@
+{
+  "name":"kutuphane-programi","private":true,"type":"module","engines":{"node":">=24"},
+  "scripts":{"build":"esbuild main.tsx --bundle --jsx=automatic --minify --outfile=public/catalog.js","start":"node server.mjs"},
+  "dependencies":{"react":"19.2.8","react-dom":"19.2.8"},
+  "devDependencies":{"esbuild":"0.28.1"}
+}

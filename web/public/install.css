@@ -1,0 +1,14 @@
+#install-banner[hidden],#install-help[hidden],#install-already[hidden],#install-reopen[hidden]{display:none!important}
+#install-banner{position:fixed;z-index:20;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom,0px));max-width:485px;margin:auto;background:#fff;border:1px solid #d9dfe3;box-shadow:0 5px 30px #172f4930;border-radius:14px;padding:15px;color:#193650}
+.install-head{display:flex;gap:12px;align-items:center}
+.install-head img{width:46px;height:46px;border-radius:10px;flex:none}
+.install-head div{flex:1;min-width:0}
+.install-head strong{display:block;font-size:16px}
+.install-head p{font-size:14px;line-height:1.35;margin:2px 0;color:#52606e}
+#install-dismiss{align-self:flex-start;font-size:24px;line-height:1;min-width:35px;min-height:35px;justify-content:center;margin:-6px -7px 0 0}
+.install-actions{display:flex;align-items:center;gap:14px;margin-top:12px;flex-wrap:wrap}
+#install-action{background:#193650;color:#fff;border-radius:7px;padding:10px 17px;min-height:44px;justify-content:center;flex:1;font-size:15px}
+#install-already{justify-content:center;min-height:44px;padding:6px 8px;color:#52606e;font-size:14px}
+#install-help{font-size:14px;line-height:1.5;margin:12px 0 0;padding:10px 12px;background:#eef2f5;border-radius:7px;color:#193650}
+
+#install-reopen{display:block;margin:8px auto 0;padding:8px 12px;color:#526678;text-decoration:underline;font-size:14px;min-height:42px}

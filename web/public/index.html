@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="tr"><head><base href="/"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Kütüphane Programı</title>
+<meta name="theme-color" content="#193650"><meta name="apple-mobile-web-app-title" content="Kütüphane Programı"><link rel="icon" href="icon.svg"><link rel="apple-touch-icon" href="icon.svg"><link rel="manifest" href="site.webmanifest"><link rel="stylesheet" href="install.css?v=2"><script defer src="install.js?v=2"></script><link rel="stylesheet" href="style.css"><script defer src="settings.js"></script><script defer src="app.js"></script><script defer src="search.js?v=katalog3"></script></head>
+<body>
+<svg class="symbol-defs" xmlns="http://www.w3.org/2000/svg"><symbol id="book" viewBox="0 0 24 24"><path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14"/></symbol><symbol id="heart" viewBox="0 0 24 24"><path d="M12 21 3.7 13C-2 6.5 6 0 12 7c6-7 14-.5 8.3 6Z"/></symbol><symbol id="pen" viewBox="0 0 24 24"><rect x="5" y="3" width="15" height="18" rx="2"/><path d="M3 8h4m-4 4h4m-4 4h4m4-8h5m-5 4h4"/></symbol><symbol id="out" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol><symbol id="search" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></symbol></svg>
+<header><div class="wrap top"><a href="/" class="brand"><img hidden id="logo" alt="" width="42" height="53"><span><span data-school></span><small>Okul Kütüphanesi</small></span></a>
+<nav><a href="/#kesfet"><svg><use href="#book"/></svg>Kitap keşfet</a><button id="favs"><svg><use href="#heart"/></svg>Favorilerim</button><button id="journal"><svg><use href="#pen"/></svg>Okuma günlüğüm</button></nav></div></header>
+<main class="wrap">
+<section class="intro"><div><div class="eyebrow"><span data-school></span></div><h1 data-name>Kütüphane Programı</h1>
+<p>Okul kütüphanemizdeki kitapları arayın, raf bilgilerine bakın ve okumak istediğiniz kitabı ayırtın.</p>
+<a class="cta" href="/kutuphane" target="_blank" rel="noopener noreferrer"><svg><use href="#search"/></svg>Kitap ara ve rezervasyon yap<svg><use href="#out"/></svg></a>
+<div hidden class="reading-guide">
+<div class="guide-heading"><strong>Kitap seçme rehberi</strong>
+<button type="button" id="guide-expand" aria-controls="guide-video"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg>Tam ekran</button></div>
+<video id="guide-video" controls playsinline preload="none"  aria-label="Kitap seçme rehberi" ><a href="rehber.mp4">Videoyu aç</a></video>
+</div><script defer src="rehber.js"></script></div>
+<img hidden id="photo" alt="Kurum fotoğrafı"></section>
+<section id="kesfet"><div class="row"><div style="max-width:36rem;margin-right:12px"><h2>Kitap keşfet</h2><p style="margin:10px 0 0;padding:9px 12px;border-left:3px solid #986a2b;background:#fff6e5;color:#243c52;font:500 15px/1.5 system-ui">Bu bölümdeki kitaplar tanıtım amacıyla paylaşılmıştır. Bazıları okul kütüphanemizde bulunmayabilir.</p></div><form id="web"><svg><use href="#search"/></svg><input id="term" maxlength="140" type="search" placeholder="Kitap veya yazar ara" aria-label="Kitap veya yazar ara"><button aria-label="Üç kaynakta ara">Ara</button></form></div>
+<p class="hint">Ara düğmesiyle önce güncel okul kataloğu, sonra seçki ve son olarak internet taranır. Arama metni çevrim içi kitap servislerine gönderilir; kişisel bilgi yazmayın.</p>
+<div id="matches" hidden aria-live="polite"></div><div id="browse"><div id="dewey" role="group" aria-label="Kitap kategorileri"></div><div id="filters"><button id="mix">Karıştır</button><span id="count" role="status"></span></div><div id="books"></div><button id="more">Daha fazla göster</button>
+<p class="hint">Kitabın okulda bulunup bulunmadığını katalogdan kontrol edebilirsiniz.</p></div></section>
+</main><footer class="wrap"><span data-school></span><span id="footer-year"></span><span id="contact"></span></footer>
+<dialog id="panel"><button class="close" aria-label="Kapat">×</button><div id="content"></div></dialog>
+<aside id="install-banner" hidden aria-label="Kütüphane Programı kurulum önerisi">
+<div class="install-head"><img src="icon.svg" alt=""><div><strong>Kütüphane Programı</strong><p>Ana ekranınızdan tek dokunuşla ulaşın.</p></div><button id="install-dismiss" type="button" aria-label="Daha sonra">×</button></div>
+<div class="install-actions"><button type="button" id="install-action" aria-controls="install-help" aria-expanded="false">Siteyi kur</button><button type="button" id="install-already" hidden>Zaten kurdum</button></div>
+<p id="install-help" hidden></p>
+</aside>
+</body></html>

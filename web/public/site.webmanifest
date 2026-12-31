@@ -1,0 +1,25 @@
+{
+  "id": "/",
+  "name": "Kütüphane Programı",
+  "short_name": "Kütüphane Programı",
+  "lang": "tr",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "theme_color": "#193650",
+  "background_color": "#fcfbf8",
+  "icons": [
+    {
+      "src": "launcher.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "school.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
